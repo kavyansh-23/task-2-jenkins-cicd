@@ -35,5 +35,35 @@ The application is served using an Nginx Docker container on port 8080.
 ### Outcome
 Successfully implemented a basic Jenkins CI/CD pipeline using Docker for application deployment.
 
+
+---
+
+## Project Screenshots
+
+### 1. Successfully Deployed Web Application
+
+The application is running successfully through the Docker container.
+
+![Deployed Application](deployed-app.jpg)
+
+### 2. Jenkins CI/CD Pipeline Execution
+
+Jenkins successfully executed the pipeline.
+
+![Jenkins Build Success](jenkins-success.jpg)
+
+---
+
+## Conclusion
+
+This project demonstrates the implementation of a basic CI/CD
+pipeline using Jenkins and Docker.
+
+The application was built, tested and deployed through
+automated pipeline stages.
+
+**Status: Successfully Completed**
+
+
 ### Internship
 DevOps Internship - Task 2
